@@ -48,3 +48,5 @@ Chia sẻ file thiết kế và prototype trên Figma để giảng viên và ng
 Figma Community: Tham khảo các UI Kit, template.
 Icon: Material Icons.
 Hình ảnh minh họa: Unsplash, Freepik.
+
+Link figma của đồ án này:https://www.figma.com/design/C5LhN6LIfuURzFTnXk51Q7/Untitled?node-id=180-2&t=OWqbxrCBfn5OxRTL-0
